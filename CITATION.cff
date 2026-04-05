@@ -1,0 +1,42 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+
+# REQ.UNIVERSAL: Professional open projects SHOULD include CITATION.cff.
+# WHY: Support correct citation and attribution.
+# ALT: Internal or private repositories may omit citation metadata.
+# CUSTOM: Update author, repository, license, and keyword fields as needed.
+# USAGE: See https://citation-file-format.github.io/ for details.
+
+cff-version: "1.2.0"
+type: software
+
+title: "Adaptive Skill Lab"
+date-released: "2026-04-04"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, USA"
+
+repository-code: "https://github.com/adaptive-interfaces/adaptive-skill-lab"
+url: "https://github.com/adaptive-interfaces/adaptive-skill-lab"
+license: MIT
+
+abstract: |
+  An incubator for developing, testing, and refining adaptive-interfaces skills
+  before they graduate to standalone repositories.
+  Includes cross-model conformance evaluation tooling,
+  skill performance benchmarking, and experimental skill patterns.
+
+keywords:
+  - agent engineering
+  - skill development
+  - evaluation
+  - benchmarking
+  - conformance testing
+  - experimental skills
+  - AI-assisted development
+
+message: "If using this project, please cite it as described in this file."

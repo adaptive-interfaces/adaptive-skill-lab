@@ -1,0 +1,66 @@
+# ============================================================
+# adaptive-skill-lab/MANIFEST.toml
+# ============================================================
+
+schema = "adaptive-interfaces-manifest-1"
+schema_url = "https://github.com/adaptive-interfaces/.github/blob/main/schemas/adaptive-interfaces-manifest-1.md"
+
+[meta]
+framework = "Adaptive Interfaces"
+framework_url = "https://github.com/adaptive-interfaces"
+framework_note = "Provides definitions and conventions for adaptive-interfaces manifest semantics."
+description = "Declarative claim of repository intent, scope, and role."
+purpose = "To make explicit the boundaries, responsibilities, and expectations of this repository relative to others."
+
+[repo]
+name = "adaptive-skill-lab"
+kind = "lab"
+description = "Incubator for developing, testing, and refining adaptive-interfaces skills before they graduate to their own repositories."
+
+[layer]
+space = "Agent Engineering"
+role = "lab"
+
+[depends]
+required = [
+  "adaptive-conformance-specification",
+
+]
+optional = [
+  "adaptive-tool-discovery",
+  "adaptive-onboarding",
+  "uvx",
+  "nodejs>=20",
+  "npx",
+]
+
+[provides]
+artifacts = [
+  "MANIFEST.toml",
+  "CITATION.cff",
+  "LICENSE",
+  "README.md",
+  "skills/",
+  "evaluation/",
+]
+
+[scope]
+includes = [
+  "incubation of new skill specifications before graduation to own repos",
+  "cross-model conformance evaluation: testing skills across different agents",
+  "skill performance benchmarking and variance analysis",
+  "evaluation tooling for adaptive-interfaces skills",
+  "experimental skill patterns not yet ready for standalone repos",
+]
+excludes = [
+  "production skill specifications (those live in their own repos)",
+  "foundational behavioral protocol (see adaptive-conformance-specification)",
+  "stable domain skills (see adaptive-tool-discovery, adaptive-onboarding)",
+]
+
+[citation]
+cff = "CITATION.cff"
+preferred = "repo"
+
+[traceability]
+identifier_map = "none"
